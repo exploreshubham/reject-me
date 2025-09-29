@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style_4.css">
+    <link href="https://fonts.googleapis.com/css2?family=Comic+Neue&display=swap" rel="stylesheet">
+
+</head>
+<body>
+    <div class="box">
+        <video width="320" height="240" autoplay muted loop class="gif1">
+    <source src="E:\Reject you\gif\gif_4.mp4" type="video/mp4">
+</video><br>
+<h1>Baby Man jao na! Kitna bhav Khaogi&#128557;</h1><br>
+<h4>bhut glt baat hai yaar</h4>
+<button class="yes">Yes</button>
+<button class="no">No</button>
+
+
+    </div> 
+<script>
+    const noBtn = document.querySelector(".no");
+const yesBtn = document.querySelector(".yes");
+function moveNoButton() {
+    const randomX = Math.random() * (window.innerWidth - 100);
+    const randomY = Math.random() * (window.innerHeight - 100);
+    noBtn.style.position = "absolute";
+    noBtn.style.left = `${randomX}px`;
+    noBtn.style.top = `${randomY}px`;
+}
+noBtn.addEventListener("mouseover", moveNoButton);
+yesBtn.addEventListener("click", () => {
+    alert("Yay! I knew you'd say yes! 💖");
+});
+</script>
+
+</body>
+</html>
